@@ -4,8 +4,6 @@ Um bloco de notas com visual de **caderno de papel de verdade** e muito mais rec
 
 Escrito em **Python + Tkinter**, sem Electron, sem navegador embutido e **sem nenhuma dependência externa**.
 
-> 📸 *Coloque aqui um print do app: `![AdvancedNotes](docs/screenshot.png)`*
-
 ---
 
 ## ✨ Recursos
@@ -131,6 +129,3 @@ AdvancedNotes/
 └── README.md
 ```
 
-## 📄 Licença
-
-Defina a licença do seu projeto (por exemplo, MIT) e adicione um arquivo `LICENSE` ao repositório.
